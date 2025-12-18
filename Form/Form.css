@@ -1,0 +1,446 @@
+/* ========================================================================= */
+/* 2. FORM BODY CONTAINER - MATCHES DOCUMENT HEADER SIZE EXACTLY            */
+/* ========================================================================= */
+
+.form-body-container {
+  width: 1200px; /* CHANGE FROM max-width TO width */
+  margin: 0 auto; /* Centers it if needed */
+  padding: 0;
+  box-sizing: border-box;
+  margin-top: 40px;
+  background-color: white; /* Ensure same background */
+}
+
+/* If you want to keep responsiveness for smaller screens: */
+@media (max-width: 1250px) {
+  .form-body-container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-body-container {
+    padding: 0 15px;
+  }
+}
+
+/* ========================================================================= */
+/* 3. FORM LAYOUT STRUCTURE                                                 */
+/* ========================================================================= */
+
+.part-section {
+  border: 2px solid black;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.part-header {
+  background-color: #e0e0e0;
+  padding: 8px 10px;
+  font-weight: bold;
+  border-bottom: 2px solid black;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+}
+
+/* Part 1 Specific Styles */
+.part-1 {
+  padding-bottom: 10px;
+}
+
+.form-row-group {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-row-group p {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+/* Instruction checkbox wrapper - FIXED */
+.instruction-checkbox-wrapper {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 5px;
+}
+
+.instruction-checkbox-wrapper .checkbox-box {
+  margin: 0 3px;
+  vertical-align: middle;
+}
+
+.checkbox-group {
+  display: flex;
+  justify-content: space-around;
+  padding: 6px 0;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.checkbox-item {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  gap: 5px;
+}
+
+/* ========================================================================= */
+/* 4. FORM TABLES                                                           */
+/* ========================================================================= */
+
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+/* Document Change Section Box */
+.form-section-boxed {
+  margin: 10px 0;
+  border: 1px solid black;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-section-boxed .form-table {
+  margin: 0;
+  border: none;
+  width: 100%;
+}
+
+.form-section-boxed td {
+  border: 2px solid black;
+  padding: 5px;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+.form-section-boxed .multi-line-title {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 1.2;
+  text-align: center;
+  width: 150px;
+}
+
+.form-section-boxed .field-label {
+  font-weight: bold;
+  font-size: 14px;
+  padding: 0 5px;
+}
+
+.form-section-boxed .field-input-cell {
+  padding: 0 5px 5px 5px;
+}
+
+/* Numbered Fields Table */
+.numbered-fields-table {
+  margin: 10px 0;
+  border: 1px solid black;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.numbered-fields-table td {
+  border: 1px solid black;
+  padding: 5px 10px;
+  vertical-align: middle;
+  box-sizing: border-box;
+}
+
+.numbered-label {
+  width: 250px;
+  font-weight: bold;
+  font-size: 16px;
+  border-left: none;
+}
+
+.large-input-cell {
+  border-right: none;
+}
+
+/* ========================================================================= */
+/* 5. INPUT FIELD STYLES                                                    */
+/* ========================================================================= */
+
+/* General Input Reset */
+.form-body-container input,
+.form-body-container textarea {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* Document Change Inputs */
+.form-section-boxed .field-input {
+  width: 100%;
+  height: 15px;
+  margin: 0;
+  border-bottom: 1px solid black !important;
+}
+
+/* Large Inputs (Affected Processes, Process Owner, Enclosure) */
+.large-input-cell .large-input {
+  width: 100%;
+  height: 15px;
+  margin: 0;
+  border-bottom: 1.5px solid black !important;
+}
+
+/* Justification Textarea */
+.justification-field-label {
+  vertical-align: top !important;
+  padding-top: 15px;
+}
+
+.justification-field-cell .tall-input {
+  width: 100%;
+  height: 80px;
+  margin: 0;
+  padding: 5px;
+  resize: vertical;
+  border: 1.5px solid black !important;
+  line-height: 1.3;
+}
+
+/* Checkboxes */
+.checkbox-item input[type="checkbox"].checkbox-box {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border: 1px solid black;
+  margin-left: 5px;
+  background-color: white;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.checkbox-item input[type="checkbox"].checkbox-box:checked::before {
+  content: '✓';
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  line-height: 14px;
+  color: black;
+}
+
+/* Signature Fields */
+.signature-row td {
+  padding: 0;
+}
+
+.signature-block {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 10px 10px 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.signature-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 250px;
+  margin-left: 30px;
+}
+
+.signature-field .field-label {
+  min-width: auto;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+.signature-field .signature-line {
+  border-bottom: 1.5px solid black !important;
+  width: 100%;
+  height: 15px;
+  margin-top: 2px;
+  font-size: 14px;
+  padding: 0;
+}
+
+/* Date Input */
+.signature-field input[type="date"] {
+  padding-right: 2px;
+}
+
+/* ========================================================================= */
+/* 6. FOOTER NOTES                                                          */
+/* ========================================================================= */
+
+.footer-notes {
+  border: 3px solid black;
+  margin-top: 20px;
+  padding: 5px 10px;
+  text-align: center;
+  font-size: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.amharic-note {
+  font-weight: bold;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.english-note {
+  font-weight: bold;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* ========================================================================= */
+/* 7. ERROR AND SUCCESS MESSAGES                                            */
+/* ========================================================================= */
+
+.form-error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 4px;
+  border-left: 4px solid #c62828;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-success-message {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 4px;
+  border-left: 4px solid #2e7d32;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ========================================================================= */
+/* 8. ACTION BUTTONS                                                        */
+/* ========================================================================= */
+
+.form-action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin: 30px 0;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-cancel, .btn-submit {
+  padding: 10px 25px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.btn-cancel {
+  background-color: #f5f5f5;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.btn-submit {
+  background-color: #0066cc;
+  color: white;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: #0052a3;
+}
+
+.btn-cancel:disabled, .btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========================================================================= */
+/* 9. RESPONSIVE STYLES                                                     */
+/* ========================================================================= */
+
+@media (max-width: 1250px) {
+  .form-body-container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .document-container {
+    padding: 10px;
+  }
+  
+  .form-row-group p {
+    flex-wrap: wrap;
+    white-space: normal;
+    font-size: 14px;
+  }
+  
+  .checkbox-group {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  .form-action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .btn-cancel, .btn-submit {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .signature-block {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  
+  .signature-field {
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .numbered-label {
+    width: 200px;
+    font-size: 14px;
+  }
+}
